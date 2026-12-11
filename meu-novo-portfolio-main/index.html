@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Portfólio de Bruno Roberto Cataneo, desenvolvedor web com experiência em JavaScript, Python, WordPress e projetos acadêmicos.">
+	<meta name="author" content="Bruno Roberto Cataneo">
+	<link rel="canonical" href="https://brunorobertocataneo.github.io/meu-novo-portfolio/">
+
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="pt_BR">
+	<meta property="og:url" content="https://brunorobertocataneo.github.io/meu-novo-portfolio/">
+	<meta property="og:title" content="Bruno Roberto Cataneo | Portfólio">
+	<meta property="og:description" content="Estudante de Ciência da Computação e desenvolvedor web. Veja projetos, habilidades e experiências.">
+	<meta property="og:image" content="https://brunorobertocataneo.github.io/meu-novo-portfolio/assets/img/og-image.jpg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Página inicial do portfólio de Bruno Roberto Cataneo">
+	<meta name="twitter:card" content="summary_large_image">
+
+	<script>
+		// Aplica o tema salvo antes de pintar a página, para não piscar o tema escuro.
+		try {
+			const savedTheme = localStorage.getItem('theme');
+			if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.setAttribute('data-theme', savedTheme);
+		} catch (error) {}
+	</script>
+
+	<link rel="preconnect" href="https://fonts.gstatic.com" />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+	<link rel="stylesheet" type="text/css" href="css/main.css?v=20261210-visual">
+
+	<link rel="icon" type="image/png" href="assets/img/logo-192.png">
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+	<script src="js/profile-visual.js" defer></script>
+	<script src="js/script.js" defer></script>
+
+	<title>Bruno Roberto Cataneo | Portfólio</title>
+</head>
+<body>
+	<header class="navbar">
+		<div class="navbar-inner">
+			<a href="#inicio" class="brand">
+				<div class="brand-avatar">
+					<img src="assets/img/logo-192.png" alt="Logo de Bruno Roberto Cataneo" width="40" height="40" />
+				</div>
+				<div class="brand-text">
+					<span class="brand-name">Bruno Cataneo</span>
+					<span class="brand-role">Desenvolvedor Web</span>
+				</div>
+			</a>
+
+			<button class="theme-toggle" type="button" aria-label="Alternar tema claro/escuro" data-theme-toggle>
+				<i class="fa-regular fa-moon"></i>
+			</button>
+
+			<button class="hamburger" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" data-toggle="nav">
+				<span class="hamburger-line"></span>
+			</button>
+
+			<ul class="nav-menu" data-nav>
+				<li><a class="nav-link" href="#sobre">Sobre</a></li>
+				<li><a class="nav-link" href="#experiencias">Experiências</a></li>
+				<li><a class="nav-link" href="#habilidades">Habilidades</a></li>
+				<li><a class="nav-link" href="#projetos">Projetos</a></li>
+				<li><a class="nav-link" href="#certificados">Certificados</a></li>
+				<li><a class="nav-link" href="#hobbies">Hobbies</a></li>
+				<li><a class="nav-cta" href="#contato"><span>Vamos conversar</span> <span>↗</span></a></li>
+			</ul>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero" id="inicio">
+			<div class="hero-copy">
+
+				<h1 class="hero-title">
+					Bruno Roberto Cataneo
+					<br />
+					<span class="sr-only">Desenvolvedor Web</span>
+					<span class="hero-typing" data-typing aria-hidden="true">Desenvolvedor Web</span>
+				</h1>
+				<p class="hero-subtitle">
+					Estudante de Ciência da Computação na UNOESC. Crio sites, sistemas e automações com JavaScript, Java, Python e PHP, sempre pensando em quem vai usar.
+				</p>
+
+				<div class="hero-actions">
+					<a href="#projetos" class="btn btn-primary">Ver principais projetos</a>
+					<a href="#sobre" class="btn btn-ghost">Conhecer minha trajetória</a>
+				</div>
+			</div>
+
+			<div class="hero-visual" data-profile-visual aria-hidden="true">
+				<div class="profile-visual">
+					<div class="profile-visual__stage">
+						<svg class="profile-visual__rings" viewBox="0 0 360 360" aria-hidden="true">
+							<defs>
+								<filter id="profile-ring-glow" x="-50%" y="-50%" width="200%" height="200%">
+									<feGaussianBlur stdDeviation="2" result="blur" />
+									<feMerge>
+										<feMergeNode in="blur" />
+										<feMergeNode in="SourceGraphic" />
+									</feMerge>
+								</filter>
+							</defs>
+							<g class="profile-visual__ring" data-ring data-speed="0.35">
+								<circle cx="180" cy="180" r="138" fill="none" stroke="rgba(45, 212, 191, 0.85)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="190 580" filter="url(#profile-ring-glow)" />
+							</g>
+							<g class="profile-visual__ring" data-ring data-speed="-0.28">
+								<circle cx="180" cy="180" r="154" fill="none" stroke="rgba(96, 165, 250, 0.75)" stroke-width="2" stroke-linecap="round" stroke-dasharray="174 610" filter="url(#profile-ring-glow)" />
+							</g>
+							<g class="profile-visual__ring" data-ring data-speed="0.22">
+								<circle cx="180" cy="180" r="170" fill="none" stroke="rgba(34, 211, 238, 0.55)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="152 660" filter="url(#profile-ring-glow)" />
+							</g>
+						</svg>
+
+						<div class="profile-visual__photo" data-profile-photo>
+							<img src="assets/vds/BRUNO.jpeg" alt="Retrato de Bruno Roberto Cataneo" width="232" height="232" />
+						</div>
+
+						<div class="profile-visual__cards">
+							<article class="profile-visual__card" data-profile-card data-float-phase="0" style="left: 2%; top: 6%;">
+								<span class="profile-visual__card-icon" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
+								<span class="profile-visual__card-title">UNOESC</span>
+								<span class="profile-visual__card-sub">Ciência da Computação</span>
+							</article>
+							<article class="profile-visual__card" data-profile-card data-float-phase="2.8" style="left: 62%; top: 68%;">
+								<span class="profile-visual__card-icon" aria-hidden="true"><i class="fa-solid fa-laptop-code"></i></span>
+								<span class="profile-visual__card-title">Dev</span>
+								<span class="profile-visual__card-sub">JS · JAVA · WP</span>
+							</article>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="sobre" aria-labelledby="titulo-sobre">
+			<div class="section-header">
+				<div>
+					<div class="section-eyebrow">Quem sou</div>
+					<h2 class="section-title" id="titulo-sobre">Sobre mim</h2>
+				</div>
+			</div>
+
+			<div class="about-grid">
+				<div class="about-text">
+					<p>
+						Meu nome é <strong>Bruno Roberto Cataneo</strong> e minha jornada com tecnologia começou no
+						primeiro curso de informática. Desde então, venho aprofundando meus conhecimentos em
+						desenvolvimento, explorando diferentes linguagens, ferramentas e áreas da computação.
+					</p>
+					<p>
+						Iniciei o Bacharelado em Ciência da Computação no Instituto Federal Catarinense (campus Videira – SC)
+						e, em busca de novas oportunidades, migrei para a <strong>Universidade do Oeste Catarinense (UNOESC)</strong>,
+						onde sigo construindo uma base sólida em algoritmos, estrutura de dados, arquitetura de software
+						e desenvolvimento web.
+					</p>
+					<p>
+						Meus objetivos são evoluir como desenvolvedor, colaborar com times multidisciplinares e participar
+						de projetos que conectem tecnologia, negócios e pessoas.
+					</p>
+				</div>
+
+				<div class="about-cards">
+					<div class="about-card">
+						<strong>Perfil</strong>
+						Responsável, curioso e com facilidade para aprender novas tecnologias. Gosto de unir teoria
+						da computação com prática de desenvolvimento para criar soluções bem pensadas.
+					</div>
+					<div class="about-card">
+						<strong>Como trabalho</strong>
+						Valorizo código limpo, comunicação direta e documentação objetiva, porém clara. Busco entender o
+						contexto do problema antes de propor a solução.
+					</div>
+					<div class="about-card">
+						<strong>Interesses</strong>
+						Desenvolvimento web, automação, machine learning e tudo que conecta programação com impacto
+						prático para pessoas e empresas.
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="experiencias" aria-labelledby="titulo-experiencias">
+			<div class="section-header">
+				<div>
+					<div class="section-eyebrow">Trajetória</div>
+					<h2 class="section-title" id="titulo-experiencias">Experiências</h2>
+				</div>
+			</div>
+
+			<div class="timeline">
+				<div class="timeline-list">
+					<article class="timeline-item">
+						<header class="timeline-heading">
+							<div>
+								<div class="timeline-role">Auxiliar de escritório – Cotação de seguros</div>
+								<div class="timeline-period">2024 – Atualmente</div>
+							</div>
+						</header>
+						<p class="timeline-body">
+							Apoio na cotação de seguros de automóvel, residencial e empresarial, além do suporte ao time
+							com tarefas administrativas e auxílio na manutenção de computadores do escritório.
+						</p>
+						<div class="timeline-taglist">
+							<span class="chip">Organização</span>
+							<span class="chip">Atendimento</span>
+							<span class="chip">Suporte técnico</span>
+						</div>
+					</article>
+
+					<article class="timeline-item">
+						<header class="timeline-heading">
+							<div>
+								<div class="timeline-role">Auxiliar de manutenção – Automação</div>
+								<div class="timeline-period">2024 – 2025</div>
+							</div>
+						</header>
+						<p class="timeline-body">
+							Atuação em automação de cortinas de aviários e chiqueiros, participando de processos de
+							instalação, manutenção e resolução de problemas em campo.
+						</p>
+						<div class="timeline-taglist">
+							<span class="chip">Automação</span>
+							<span class="chip">Infraestrutura</span>
+						</div>
+					</article>
+
+					<article class="timeline-item">
+						<header class="timeline-heading">
+							<div>
+								<div class="timeline-role">Desenvolvedor Frontend – Whap</div>
+								<div class="timeline-period">2023 – 2024</div>
+							</div>
+						</header>
+						<p class="timeline-body">
+							Desenvolvimento de soluções web com foco em experiência do usuário utilizando
+							<strong>WordPress</strong> e personalização de temas, componentes e páginas.
+						</p>
+						<div class="timeline-taglist">
+							<span class="chip">WordPress</span>
+							<span class="chip">Frontend</span>
+							<span class="chip">UX básica</span>
+						</div>
+					</article>
+
+					<article class="timeline-item">
+						<header class="timeline-heading">
+							<div>
+								<div class="timeline-role">Programador de Sistemas da Informação – SENAI</div>
+								<div class="timeline-period">2023</div>
+							</div>
+						</header>
+						<p class="timeline-body">
+							Formação focada em programação, lógica, bancos de dados e desenvolvimento de aplicações usando
+							<strong>JavaScript</strong>, <strong>Python</strong> (Machine Learning), <strong>MySQL</strong>
+							e <strong>PHP</strong>.
+						</p>
+						<div class="timeline-taglist">
+							<span class="chip">JavaScript</span>
+							<span class="chip">Python</span>
+							<span class="chip">PHP</span>
+							<span class="chip">MySQL</span>
+						</div>
+					</article>
+
+					<article class="timeline-item">
+						<header class="timeline-heading">
+							<div>
+								<div class="timeline-role">Montagem e Manutenção de Microcomputadores – SENAI</div>
+								<div class="timeline-period">2021</div>
+							</div>
+						</header>
+						<p class="timeline-body">
+							Formação em montagem, manutenção de computadores e redes locais, incluindo práticas com
+							<strong>C++</strong> e fundamentos de hardware.
+						</p>
+						<div class="timeline-taglist">
+							<span class="chip">Hardware</span>
+							<span class="chip">Redes</span>
+							<span class="chip">C++</span>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="habilidades" aria-labelledby="titulo-habilidades">
+			<div class="section-header">
+				<div>
+					<div class="section-eyebrow">Ferramentas e tecnologias</div>
+					<h2 class="section-title" id="titulo-habilidades">Habilidades</h2>
+				</div>
+			</div>
+
+			<div class="skills-grid">
+				<div class="skills-columns">
+					<div class="skill-card">
+						<div class="skill-card-illustration">
+							<img src="assets/img/habilidades/frontend.webp" alt="Ilustração de Bruno como mago controlando telas de interfaces web" width="800" height="800" loading="lazy" decoding="async" />
+						</div>
+						<h3>Frontend Web</h3>
+						<p>
+							Construção de interfaces responsivas com foco em legibilidade, espaçamento e hierarquia
+							visual, sempre pensando na experiência do usuário final.
+						</p>
+						<div class="skill-tags">
+							<span class="skill-pill">HTML semântico</span>
+							<span class="skill-pill">CSS moderno</span>
+							<span class="skill-pill">JavaScript</span>
+							<span class="skill-pill">Responsividade</span>
+						</div>
+					</div>
+
+					<div class="skill-card">
+						<div class="skill-card-illustration">
+							<img src="assets/img/habilidades/python-automacao.webp" alt="Ilustração de Bruno programando um projeto de automação em Python" width="800" height="800" loading="lazy" decoding="async" />
+						</div>
+						<h3>Python e automação</h3>
+						<p>
+							Experiência com Python em contexto de machine learning e automação, aplicando lógica e
+							tratamento de dados para resolver problemas práticos.
+						</p>
+						<div class="skill-tags">
+							<span class="skill-pill">Python</span>
+							<span class="skill-pill">ML introdutório</span>
+							<span class="skill-pill">Scripts e utilitários</span>
+						</div>
+					</div>
+
+					<div class="skill-card">
+						<div class="skill-card-illustration">
+							<img src="assets/img/habilidades/wordpress.webp" alt="Ilustração de Bruno como chef preparando um site em WordPress" width="800" height="800" loading="lazy" decoding="async" />
+						</div>
+						<h3>WordPress e CMS</h3>
+						<p>
+							Criação e personalização de sites em WordPress, ajustando temas, layouts e conteúdo para
+							atender necessidades específicas de clientes e projetos.
+						</p>
+						<div class="skill-tags">
+							<span class="skill-pill">WordPress</span>
+							<span class="skill-pill">Temas</span>
+							<span class="skill-pill">Landing pages</span>
+						</div>
+					</div>
+
+					<div class="skill-card">
+						<div class="skill-card-illustration">
+							<img src="assets/img/habilidades/edicao-video.webp" alt="Ilustração de Bruno editando vídeo no computador" width="800" height="800" loading="lazy" decoding="async" />
+						</div>
+						<h3>Edição de vídeo</h3>
+						<p>
+							Experiência com edição de vídeo para web, produzindo materiais como apresentações, conteúdos
+							educacionais e peças para redes sociais, sempre com atenção a ritmo, narrativa e clareza visual.
+						</p>
+						<div class="skill-tags">
+							<span class="skill-pill">Edição de vídeo</span>
+							<span class="skill-pill">Motion básico</span>
+							<span class="skill-pill">Conteúdo para web</span>
+						</div>
+					</div>
+					<div class="skill-card">
+						<div class="skill-card-illustration">
+							<img src="assets/img/habilidades/seguros.webp" alt="Ilustração de Bruno atendendo clientes de seguros ao telefone" width="800" height="800" loading="lazy" decoding="async" />
+						</div>
+						<h3>Seguro Auto e Residencial e Demais Ramos</h3>
+						<p>
+							Especialista em proteção de bens móveis e imóveis, com foco em consultoria de coberturas personalizadas e gestão de assistências 24h para garantir conforto e economia.
+						</p>
+						<div class="skill-tags">
+							<span class="skill-pill">Gestão de Sinistros</span>
+							<span class="skill-pill">Assistência 24h</span>
+							<span class="skill-pill">Análise de Perfil</span>
+							<span class="skill-pill">Custo-Benefício</span>
+						</div>
+					</div>
+					<div class="skill-card">
+						<div class="skill-card-illustration">
+							<img src="assets/img/habilidades/treinamento-ia.webp" alt="Ilustração de Bruno trabalhando com treinamento de I.A." width="800" height="800" loading="lazy" decoding="async" />
+						</div>
+						<h3>Treinamento de I.A.</h3>
+						<p>
+							Desenvolvimento e refinamento de modelos de inteligência artificial, atuando no pré-processamento de dados, 
+							otimização de arquiteturas neurais e fluxos de MLOps para garantir eficiência e precisão técnica.
+						</p>
+						<div class="skill-tags">
+							<span class="skill-pill">Python</span>
+							<span class="skill-pill">Deep Learning</span>
+							<span class="skill-pill">MLOps</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="projetos" aria-labelledby="titulo-projetos">
+			<div class="section-header">
+				<div>
+					<div class="section-eyebrow">Portfólio</div>
+					<h2 class="section-title" id="titulo-projetos">Principais projetos</h2>
+				</div>
+				<p class="section-description">
+					Uma seleção de sistemas, automações e experiências web: de aplicações full-stack a interfaces interativas.
+				</p>
+			</div>
+
+			<div class="project-filters" role="group" aria-label="Filtrar projetos por categoria">
+				<button type="button" class="project-filter is-active" data-filter="todos" aria-pressed="true">Todos <span class="project-filter-count">14</span></button>
+				<button type="button" class="project-filter" data-filter="web" aria-pressed="false">Sites e apps <span class="project-filter-count">7</span></button>
+				<button type="button" class="project-filter" data-filter="sistemas" aria-pressed="false">Sistemas <span class="project-filter-count">3</span></button>
+				<button type="button" class="project-filter" data-filter="jogos" aria-pressed="false">Jogos <span class="project-filter-count">2</span></button>
+				<button type="button" class="project-filter" data-filter="academicos" aria-pressed="false">Acadêmicos <span class="project-filter-count">2</span></button>
+			</div>
+
+			<div class="projects-grid" id="projects-grid">
+
+				<article class="project-card" data-category="web">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/lista-de-tarefas.webp" alt="Lista de Tarefas com três pendências de exemplo, uma delas concluída" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Aplicação Web</span>
+						<h3 class="project-title">Lista de Tarefas</h3>
+						<p class="project-description">Adicione, conclua e exclua tarefas. A lista fica salva no próprio navegador, mesmo depois de fechar a página.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://brunorobertocataneo.github.io/Lista-De-Tarefas/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+							<a class="project-code" href="https://github.com/brunorobertocataneo/Lista-De-Tarefas" target="_blank" rel="noopener noreferrer" aria-label="Código de Lista de Tarefas no GitHub (abre em nova aba)"><i class="fa-brands fa-github" aria-hidden="true"></i> Código</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="web">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/one-piece.webp" alt="Página inicial da experiência interativa One Piece: The Grand Voyage" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Experiência Interativa</span>
+						<h3 class="project-title">One Piece: The Grand Voyage</h3>
+						<p class="project-description">Site inspirado em One Piece, com capítulos interativos da tripulação e cenas animadas dos navios Going Merry e Thousand Sunny.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>Next.js</span><span>React</span><span>GSAP</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://brunorobertocataneo.github.io/one-piece-the-grand-voyage/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+							<a class="project-code" href="https://github.com/brunorobertocataneo/one-piece-the-grand-voyage" target="_blank" rel="noopener noreferrer" aria-label="Código de One Piece: The Grand Voyage no GitHub (abre em nova aba)"><i class="fa-brands fa-github" aria-hidden="true"></i> Código</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="web">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/west-coast-motors.webp" alt="Estoque de veículos do protótipo West Coast Motors" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Protótipo Web</span>
+						<h3 class="project-title">West Coast Motors</h3>
+						<p class="project-description">Concessionária fictícia com estoque pesquisável, filtros de veículos e simulador de financiamento. A navegação é inspirada nos jogos dos anos 2000.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://brunorobertocataneo.github.io/loja-de-carros/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+							<a class="project-code" href="https://github.com/brunorobertocataneo/loja-de-carros" target="_blank" rel="noopener noreferrer" aria-label="Código de West Coast Motors no GitHub (abre em nova aba)"><i class="fa-brands fa-github" aria-hidden="true"></i> Código</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="sistemas">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/vision-cinemas.webp" alt="Vitrine de filmes na demonstração do Vision Cinemas" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Sistema Full Stack</span>
+						<h3 class="project-title">Vision Cinemas</h3>
+						<p class="project-description">Sistema de rede de cinemas com API Java/Spring Boot, autenticação, programação de sessões e compra de ingressos com escolha de assentos.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>Java</span><span>Spring Boot</span><span>MySQL</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://github.com/brunorobertocataneo/REDE-CINEMA-FINAL" target="_blank" rel="noopener noreferrer">Ver código <i class="fa-solid fa-code" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="sistemas">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/monitorrenova.webp" alt="Painel de vencimentos do MonitorRenova com dados fictícios" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Sistema &amp; Automação</span>
+						<h3 class="project-title">MonitorRenova</h3>
+						<p class="project-description">Sistema acadêmico para acompanhamento de vencimentos de seguros, filtros, indicadores e histórico de situações, com demonstração independente de fluxo n8n.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>PHP</span><span>MySQL</span><span>Docker</span><span>n8n</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://github.com/brunorobertocataneo/Monitorrenova" target="_blank" rel="noopener noreferrer">Ver código <i class="fa-solid fa-code" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="jogos">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/nossos-universos.webp" alt="Mapa das três ilhas da aventura Nossos Universos" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Jogo 2D</span>
+						<h3 class="project-title">Nossos Universos</h3>
+						<p class="project-description">Aventura em navegador com três mundos inspirados em animes, exploração em 2D e desafios para avançar entre as fases.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://brunorobertocataneo.github.io/Joguinho/aventura-2d-v3/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+							<a class="project-code" href="https://github.com/brunorobertocataneo/Joguinho" target="_blank" rel="noopener noreferrer" aria-label="Código de Nossos Universos no GitHub (abre em nova aba)"><i class="fa-brands fa-github" aria-hidden="true"></i> Código</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="sistemas">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/bibliotecaorm.webp" alt="Saída real da demonstração da BibliotecaORM com operações no banco" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Projeto Acadêmico</span>
+						<h3 class="project-title">BibliotecaORM</h3>
+						<p class="project-description">Mini-ORM em PHP para cadastrar e consultar livros e autores. Demonstra repositórios, relacionamentos e transações pelo terminal.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>PHP</span><span>PDO</span><span>MySQL</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://github.com/brunorobertocataneo/Trabalho-Biblioteca-PHP" target="_blank" rel="noopener noreferrer">Ver código <i class="fa-solid fa-code" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="web">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/full-energy.webp" alt="Carrossel de sabores do site Full Energy" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Site de Produto</span>
+						<h3 class="project-title">Full Energy</h3>
+						<p class="project-description">Site da marca com carrossel de sabores, catálogo e formulário que monta uma solicitação de pedido para envio pelo WhatsApp.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://brunorobertocataneo.github.io/FULL-ENERGY/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+							<a class="project-code" href="https://github.com/brunorobertocataneo/FULL-ENERGY" target="_blank" rel="noopener noreferrer" aria-label="Código de Full Energy no GitHub (abre em nova aba)"><i class="fa-brands fa-github" aria-hidden="true"></i> Código</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="web">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/ers.webp" alt="Página inicial do site ERS Seguros" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Site Institucional</span>
+						<h3 class="project-title">ERS</h3>
+						<p class="project-description">Site corporativo responsivo de uma corretora de seguros, com temas claro e escuro, interface de cookies e contato via WhatsApp.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>HTML</span><span>CSS</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://brunorobertocataneo.github.io/ERS/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+							<a class="project-code" href="https://github.com/brunorobertocataneo/ERS" target="_blank" rel="noopener noreferrer" aria-label="Código de ERS no GitHub (abre em nova aba)"><i class="fa-brands fa-github" aria-hidden="true"></i> Código</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="web">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/nosso-grande-dia.webp" alt="Página inicial da lista de presentes do projeto Nosso Grande Dia" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Protótipo Interativo</span>
+						<h3 class="project-title">Nosso Grande Dia</h3>
+						<p class="project-description">Protótipo responsivo de lista de presentes com cotas simuladas, filtros e reservas locais. Não processa pagamentos reais.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://github.com/brunorobertocataneo/nosso-grande-dia" target="_blank" rel="noopener noreferrer">Ver código <i class="fa-solid fa-code" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="jogos">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/jogo-da-memoria.webp" alt="Tabuleiro do Jogo da Memória de Programação com uma carta revelada" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Game</span>
+						<h3 class="project-title">Jogo da Memória: Programação</h3>
+						<p class="project-description">Jogo da memória com temática de programação, focado em manipulação de estado e interatividade.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://brunorobertocataneo.github.io/programming_memory_game/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+							<a class="project-code" href="https://github.com/brunorobertocataneo/programming_memory_game" target="_blank" rel="noopener noreferrer" aria-label="Código de Jogo da Memória: Programação no GitHub (abre em nova aba)"><i class="fa-brands fa-github" aria-hidden="true"></i> Código</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="web">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/calculadora.webp" alt="Calculadora exibindo o resultado de uma soma" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Lógica e UI</span>
+						<h3 class="project-title">Calculadora</h3>
+						<p class="project-description">Calculadora desenvolvida em JavaScript para treinar lógica, manipulação de DOM e feedback visual.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://brunorobertocataneo.github.io/Calculadora/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+							<a class="project-code" href="https://github.com/brunorobertocataneo/Calculadora" target="_blank" rel="noopener noreferrer" aria-label="Código de Calculadora no GitHub (abre em nova aba)"><i class="fa-brands fa-github" aria-hidden="true"></i> Código</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="academicos">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/olhar-cultural.webp" alt="Página sobre Angola no projeto Olhar Cultural" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Projeto Acadêmico</span>
+						<h3 class="project-title">Olhar Cultural</h3>
+						<p class="project-description">Experiência digital voltada à cultura, com foco em apresentação visual limpa e navegação clara.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://brunorobertocataneo.github.io/olhar_cultural/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+							<a class="project-code" href="https://github.com/brunorobertocataneo/olhar_cultural" target="_blank" rel="noopener noreferrer" aria-label="Código de Olhar Cultural no GitHub (abre em nova aba)"><i class="fa-brands fa-github" aria-hidden="true"></i> Código</a>
+						</div>
+					</div>
+				</article>
+
+				<article class="project-card" data-category="academicos">
+					<div class="project-thumb">
+						<img src="assets/img/projetos/ia-na-educacao.webp" alt="Página inicial do projeto IA na Educação" width="1152" height="648" loading="lazy" decoding="async" />
+					</div>
+					<div class="project-body">
+						<span class="project-type">Projeto Acadêmico</span>
+						<h3 class="project-title">IA na Educação</h3>
+						<p class="project-description">Projeto que discute o impacto da inteligência artificial na educação, com foco em conteúdo e visual.</p>
+						<div class="project-stack" aria-label="Tecnologias"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+						<div class="project-actions">
+							<a class="project-link" href="https://brunorobertocataneo.github.io/I.A-NA-EDUCACAO/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <span class="sr-only">(abre em nova aba)</span></a>
+							<a class="project-code" href="https://github.com/brunorobertocataneo/I.A-NA-EDUCACAO" target="_blank" rel="noopener noreferrer" aria-label="Código de IA na Educação no GitHub (abre em nova aba)"><i class="fa-brands fa-github" aria-hidden="true"></i> Código</a>
+						</div>
+					</div>
+				</article>
+			</div>
+
+			<p class="projects-status sr-only" aria-live="polite"></p>
+
+			<div class="projects-more">
+				<button type="button" class="btn btn-ghost projects-more-btn" aria-controls="projects-grid" aria-expanded="false">Ver todos os projetos</button>
+			</div>
+		</section>
+
+		<section class="section" id="certificados" aria-labelledby="titulo-certificados">
+			<div class="section-header">
+				<div>
+					<div class="section-eyebrow">Formação</div>
+					<h2 class="section-title" id="titulo-certificados">Certificados e cursos</h2>
+				</div>
+				<p class="section-description">
+					Minha formação reúne graduação, cursos técnicos e capacitações em desenvolvimento, redes, cibersegurança, inteligência artificial e outras áreas.
+				</p>
+			</div>
+
+			<p class="cert-note">Em destaque, minha graduação e os dois cursos técnicos do SENAI. Currículo e certificados podem ser enviados mediante solicitação pelo contato.</p>
+
+			<div class="cert-list">
+				<div class="cert-card">
+					<div class="cert-title">Bacharelado em Ciência da Computação</div>
+					<p>Curso superior com foco em fundamentos de computação, estruturas de dados, algoritmos e desenvolvimento de software.</p>
+					<div class="cert-meta">
+						<span>UNOESC</span>
+						<span>2025 – 2028 (em andamento)</span>
+					</div>
+				</div>
+
+				<div class="cert-card">
+					<div class="cert-title">Programador de Sistemas da Informação</div>
+					<p>Formação de 800h com foco em desenvolvimento de sistemas, bancos de dados e linguagem de programação.</p>
+					<div class="cert-meta">
+						<span>SENAI – Videira</span>
+						<span>Concluído em 2023</span>
+					</div>
+				</div>
+
+				<div class="cert-card">
+					<div class="cert-title">Suporte e Manutenção em Microcomputadores e Redes Locais</div>
+					<p>Curso de 800h abordando hardware, montagem e redes locais, além de fundamentos de C++.</p>
+					<div class="cert-meta">
+						<span>SENAI – Videira</span>
+						<span>Concluído em 2021</span>
+					</div>
+				</div>
+			</div>
+
+			<details class="cert-more">
+				<summary>Ver todos os certificados (23)</summary>
+				<div class="cert-groups">
+					<div class="cert-group">
+						<h3>Tecnologia e desenvolvimento</h3>
+						<ul class="cert-compact">
+							<li>Fundamentos do Hardware do Computador <small>Cisco Academy, 2025</small></li>
+							<li>Scrum <small>SENAI – Videira, 2023</small></li>
+							<li>Design Thinking <small>SENAI – Videira, 2023</small></li>
+							<li>Tecnologias 4.0 no Contexto da Indústria <small>SENAI – Videira, 2023</small></li>
+							<li>Maratona Tech <small>Maratona Tech, 2023</small></li>
+							<li>Hello: Descobrindo o Mundo da Tecnologia <small>SENAI – Videira, 2021</small></li>
+							<li>Design Gráfico <small>Instituto Mega, 2020 – 2021</small></li>
+							<li>Robótica <small>SENAI – Videira, 2019</small></li>
+							<li>Instalações Elétricas e Automação Residencial <small>SENAI – Videira, 2019</small></li>
+						</ul>
+					</div>
+					<div class="cert-group">
+						<h3>Segurança, IA e inglês</h3>
+						<ul class="cert-compact">
+							<li>Introdução à Cibersegurança <small>Segurança da informação</small></li>
+							<li>Sensibilização para a Segurança Digital <small>Segurança da informação</small></li>
+							<li>Segurança digital — práticas para prevenir ameaças cibernéticas <small>Segurança da informação</small></li>
+							<li>IA na Prática — Ferramentas de IA e sua Utilização Prática <small>Inteligência artificial</small></li>
+							<li>IA na Prática — Aplicabilidades Éticas e Responsáveis <small>Inteligência artificial</small></li>
+							<li>Engenharia de Prompt — Como Criar Instruções Claras e Eficazes para a IA <small>Inteligência artificial</small></li>
+							<li>English for IT — Advice and Time <small>Inglês técnico</small></li>
+						</ul>
+					</div>
+					<div class="cert-group">
+						<h3>Outras formações</h3>
+						<ul class="cert-compact">
+							<li>SIDEHU — III Seminário Interdisciplinar de Desenvolvimento Humano <small>Evento acadêmico</small></li>
+							<li>Aprendizagem Industrial em Fabricação e Conservação de Alimentos <small>Formação industrial</small></li>
+							<li>Fabricação e Conservação de Alimentos <small>Formação industrial</small></li>
+							<li>Boas Práticas de Fabricação <small>Formação industrial</small></li>
+							<li>Mecânica Básica <small>Formação técnica</small></li>
+							<li>HDI — Vida Individual <small>Seguros</small></li>
+							<li>Grand Prix 2022 <small>Evento</small></li>
+						</ul>
+					</div>
+				</div>
+			</details>
+		</section>
+
+		<section class="section" id="hobbies" aria-labelledby="titulo-hobbies">
+			<div class="section-header">
+				<div>
+					<div class="section-eyebrow">Além do código</div>
+					<h2 class="section-title" id="titulo-hobbies">Hobbies e interesses</h2>
+				</div>
+				<p class="section-description">
+					Algumas das atividades que fazem parte do meu dia a dia e que também influenciam minha forma de
+					pensar, criar e resolver problemas.
+				</p>
+			</div>
+
+			<div class="hobbies-carousel" aria-label="Carrossel de hobbies">
+				<button class="hobbies-control hobbies-control-prev" type="button" aria-label="Hobby anterior">
+					<i class="fa-solid fa-chevron-left"></i>
+				</button>
+
+				<div class="hobbies-viewport">
+					<div class="hobbies-track">
+						<article class="hobby-card">
+							<div class="hobby-image">
+								<img src="assets/img/hobbies/violao.webp" alt="Ilustração de Bruno tocando violão" width="800" height="800" loading="lazy" decoding="async" />
+							</div>
+							<h3>Tocar Violão</h3>
+							<p>
+								Ainda no começo, mas gosto de tocar e aprender mais.
+							</p>
+						</article>
+
+						<article class="hobby-card">
+							<div class="hobby-image">
+								<img src="assets/img/hobbies/pesca.webp" alt="Ilustração de Bruno pescando em um píer" width="800" height="800" loading="lazy" decoding="async" />
+							</div>
+							<h3>Pesca</h3>
+							<p>
+								Passar um tempo fora, relaxar e aproveitar a natureza.
+							</p>
+						</article>
+
+						<article class="hobby-card">
+							<div class="hobby-image">
+								<img src="assets/img/hobbies/leitura.webp" alt="Ilustração de Bruno lendo cercado de livros" width="800" height="800" loading="lazy" decoding="async" />
+							</div>
+							<h3>Leitura e estudo contínuo</h3>
+							<p>
+								Ler sobre tecnologia, produtividade e desenvolvimento pessoal para manter a mente ativa e
+								atualizada.
+							</p>
+						</article>
+
+						<article class="hobby-card">
+							<div class="hobby-image">
+								<img src="assets/img/hobbies/jogos.webp" alt="Ilustração de Bruno jogando videogame" width="800" height="800" loading="lazy" decoding="async" />
+							</div>
+							<h3>Jogos e tecnologia</h3>
+							<p>
+								Jogos eletrônicos como forma de relaxar, mas também de observar interfaces, feedbacks e
+								experiências imersivas.
+							</p>
+						</article>
+
+						<article class="hobby-card">
+							<div class="hobby-image">
+								<img src="assets/img/hobbies/ar-livre.webp" alt="Ilustração de Bruno treinando com halteres" width="800" height="800" loading="lazy" decoding="async" />
+							</div>
+							<h3>Academia e atividades físicas</h3>
+							<p>
+								Treinos e atividades físicas para equilibrar o tempo em frente às telas e renovar as
+								ideias.
+							</p>
+						</article>
+					</div>
+				</div>
+
+				<button class="hobbies-control hobbies-control-next" type="button" aria-label="Próximo hobby">
+					<i class="fa-solid fa-chevron-right"></i>
+				</button>
+			</div>
+		</section>
+
+		<section class="contact" id="contato" aria-labelledby="titulo-contato">
+			<div>
+				<h2 class="contact-title" id="titulo-contato">Vamos falar sobre seu próximo projeto?</h2>
+				<p class="contact-text">
+					Estou disponível para estágio, vagas júnior e projetos freelance em desenvolvimento web.
+					Se você busca alguém dedicado, em evolução constante e com boa base técnica, será um prazer conversar.
+				</p>
+				<a class="contact-email" href="mailto:bruno31.cataneo@gmail.com">
+					<i class="fa-regular fa-envelope"></i>
+					<span>bruno31.cataneo@gmail.com</span>
+				</a>
+			</div>
+			<div class="contact-social">
+				<div class="social-row">
+					<a class="social-pill" href="https://github.com/brunorobertocataneo" target="_blank" rel="noreferrer" aria-label="GitHub">
+						<i class="fa-brands fa-github"></i>
+					</a>
+					<a class="social-pill" href="https://www.linkedin.com/in/bruno-roberto-cataneo-0b38132a5/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+						<i class="fa-brands fa-linkedin"></i>
+					</a>
+					<a class="social-pill" href="https://wa.me/qr/VEIMALFZP7C6N1" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+						<i class="fa-brands fa-whatsapp"></i>
+					</a>
+					<a class="social-pill" href="https://www.instagram.com/bruno_r_cataneo/" target="_blank" rel="noreferrer" aria-label="Instagram">
+						<i class="fa-brands fa-instagram"></i>
+					</a>
+					<a class="social-pill" href="https://www.facebook.com/bruno.cataneo.798/" target="_blank" rel="noreferrer" aria-label="Facebook">
+						<i class="fa-brands fa-facebook"></i>
+					</a>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="footer-meta">
+			<span>© <span data-year>2026</span> · Bruno Roberto Cataneo</span>
+			<div class="footer-links">
+				<a href="#inicio">Início</a>
+				<a href="#sobre">Sobre</a>
+				<a href="#experiencias">Experiências</a>
+				<a href="#habilidades">Habilidades</a>
+				<a href="#projetos">Projetos</a>
+				<a href="#certificados">Certificados</a>
+				<a href="#hobbies">Hobbies</a>
+				<a href="#contato">Contato</a>
+			</div>
+		</div>
+	</footer>
+</body>
+</html>

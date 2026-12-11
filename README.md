@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://brunorobertocataneo.github.io/meu-novo-portfolio/"><strong>Acessar o portfólio online</strong></a>
+  <a href="https://brunorobertocataneo.github.io/portfolio/"><strong>Acessar o portfólio online</strong></a>
 </p>
 
 Sou estudante de Ciência da Computação na UNOESC e trabalho com cotação de seguros e suporte de TI. Este repositório guarda o meu portfólio pessoal: um site estático que reúne projetos de desenvolvimento, habilidades, experiências e formações.
 
-[![Página inicial do portfólio](assets/img/og-image.jpg)](https://brunorobertocataneo.github.io/meu-novo-portfolio/)
+[![Página inicial do portfólio](assets/img/og-image.jpg)](https://brunorobertocataneo.github.io/portfolio/)
 
 ## O que tem no site
 
@@ -60,8 +60,8 @@ assets/readme/      ilustrações usadas neste README
 ## Executar localmente
 
 ```bash
-git clone https://github.com/brunorobertocataneo/meu-novo-portfolio.git
-cd meu-novo-portfolio
+git clone https://github.com/brunorobertocataneo/portfolio.git
+cd portfolio
 python3 -m http.server 8000
 ```
 
